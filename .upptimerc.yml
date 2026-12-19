@@ -49,6 +49,16 @@ status-website:
   metaTags:
     - name: description
       content: "Live availability of the EyalSec website, dashboard, API and docs, checked every five minutes."
+  # Link previews. Incident pages share this head, so it names no URL.
+  customHeadHtml: >-
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="EyalSec">
+    <meta property="og:title" content="EyalSec status">
+    <meta property="og:description" content="Live availability of the EyalSec website, dashboard, API and docs, checked every five minutes.">
+    <meta property="og:image" content="https://eyalsec.github.io/assets/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@EyalSec">
   theme: dark
   css: >-
     :root:root{--body-background-color:#111310;--body-text-color:#f2f1ea;--card-background-color:#181a15;--nav-background-color:#14160f;--nav-border-bottom-color:#2a2c27;--nav-current-border-bottom-color:#e8b04b;--card-border-color:#2a2c27;--down-border-left-color:#d64545;--down-background-color:#3a1717;--degraded-border-left-color:#e8b04b;--up-border-left-color:#8bbf6b;--tag-color:#111310;--tag-up-background-color:#8bbf6b;--tag-down-background-color:#d64545;--tag-degraded-background-color:#e8b04b;--change-background-color:#e8b04b;--error-button-border-color:#c9a15e;--error-button-background-color:#e8b04b;--error-button-color:#111310;--submit-button-border-color:#c9a15e;--submit-button-background-color:#e8b04b;--submit-button-color:#111310;--graph-opacity:1;--graph-filter:none}
